@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - BAC Puzzle Game Block Arrow Card</title>
+  <meta name="description" content="Privacy Policy for BAC Puzzle Game Block Arrow Card (glab.blockforge), an offline puzzle arcade for Android." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="privacy-policy.html">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="b1"></span>
+          <span class="b2"></span>
+          <span class="b3"></span>
+          <span class="b4"></span>
+        </div>
+        <div>
+          <div class="brand-title">BAC PUZZLE</div>
+          <div class="brand-sub">BLOCK &middot; ARROW &middot; CARD</div>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="btnPrint" class="btn" type="button">Print / PDF</button>
+        <button id="btnTop" class="btn btn-primary" type="button">Back to Top</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <nav class="toc" aria-label="Policy sections">
+      <p class="toc-label">SECTIONS</p>
+      <ul>
+        <li><a class="active" href="#overview">1. Overview</a></li>
+        <li><a href="#local-data">2. Local Offline Data</a></li>
+        <li><a href="#advertising">3. Advertising (AdMob)</a></li>
+        <li><a href="#permissions">4. Device Permissions</a></li>
+        <li><a href="#security">5. Data Security</a></li>
+        <li><a href="#children">6. Children's Privacy</a></li>
+        <li><a href="#changes">7. Policy Updates</a></li>
+        <li><a href="#contact">8. Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <section class="hero-card">
+        <span class="hero-badge">PRIVACY POLICY</span>
+        <h1>BAC Puzzle Game Block Arrow Card</h1>
+        <div class="meta-row">
+          <span>Package: <code>glab.blockforge</code></span>
+          <span>Effective Date: <strong>December 1, 2026</strong></span>
+        </div>
+
+        <div class="highlights">
+          <div class="highlight-box">
+            <strong>No Accounts Needed</strong>
+            <span>No sign-up, login, or developer backend servers.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>100% Offline Play</strong>
+            <span>High scores and boards stay locally on your device.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>Ad-Free Home Hub</strong>
+            <span>Optional rewarded ads only when you choose to refill.</span>
+          </div>
+        </div>
+      </section>
+
+      <article id="overview" class="policy-card">
+        <h2><span class="section-num">1</span> Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>BAC Puzzle Game Block Arrow Card</strong>
+          (Android package <code>glab.blockforge</code>) handles information when you play
+          Block Classic, Blast Rush, Arrow Escape, 2048 Merge, and Klondike Solitaire.
+        </p>
+        <p>
+          We do not operate any custom backend server, do not require user accounts, and do not
+          collect personal details such as your name, email address, phone number, contacts,
+          or precise location.
+        </p>
+      </article>
+
+      <article id="local-data" class="policy-card">
+        <h2><span class="section-num">2</span> Local Offline Data</h2>
+        <p>
+          All gameplay state and preferences are stored strictly on your device using Android
+          <code>SharedPreferences</code>:
+        </p>
+        <ul>
+          <li>High scores, level progress, wins, losses, best times, and daily challenge completion dates.</li>
+          <li>In-progress board snapshots so you can resume a puzzle after closing the app.</li>
+          <li>Audio, haptic feedback, draw mode, and card/table theme settings.</li>
+        </ul>
+        <p>
+          You can clear all locally stored data at any time by clearing the app's storage or
+          uninstalling the app from your device.
+        </p>
+      </article>
+
+      <article id="advertising" class="policy-card">
+        <h2><span class="section-num">3</span> Advertising (Google AdMob)</h2>
+        <p>
+          The app integrates the <strong>Google Mobile Ads SDK</strong> to display in-game banner
+          ads and optional user-initiated rewarded video ads (for example, refilling power-up
+          charges or continuing after running out of moves/hearts). The Home hub screen does
+          not display ads.
+        </p>
+        <p>
+          When an internet connection is available, Google Mobile Ads may automatically collect
+          and process device identifiers (such as the Android Advertising ID), IP address,
+          coarse diagnostics, and ad interaction metrics to serve and measure ads. For details,
+          please review
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+          and
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Data Disclosure</a>.
+        </p>
+        <p>
+          If you play completely offline, ads will not load and all puzzle modes remain playable.
+        </p>
+      </article>
+
+      <article id="permissions" class="policy-card">
+        <h2><span class="section-num">4</span> Device Permissions</h2>
+        <p>The app requests only minimal network permissions required by the Google Mobile Ads SDK:</p>
+        <ul>
+          <li><code>INTERNET</code>: Used solely by the ad SDK to request and display ads when online.</li>
+          <li><code>ACCESS_NETWORK_STATE</code>: Used to check connectivity status before loading ads.</li>
+        </ul>
+        <p>
+          No camera, microphone, contacts, SMS, call log, or storage permissions are requested.
+        </p>
+      </article>
+
+      <article id="security" class="policy-card">
+        <h2><span class="section-num">5</span> Data Security</h2>
+        <ul>
+          <li>Cleartext (unencrypted HTTP) network traffic is disabled via Android Network Security Config.</li>
+          <li>Cloud backup and device-to-device app data extraction are disabled for local preference files.</li>
+          <li>Local scores and saved states are protected with hardware-backed <code>AndroidKeyStore</code> HMAC-SHA256 integrity verification.</li>
+        </ul>
+      </article>
+
+      <article id="children" class="policy-card">
+        <h2><span class="section-num">6</span> Children's Privacy</h2>
+        <p>
+          BAC Puzzle Game Block Arrow Card does not knowingly collect personal information from
+          children under 13 (or the applicable age in your jurisdiction). If you believe any
+          personal information was inadvertently provided through third-party ad services, please
+          contact us so we can assist promptly.
+        </p>
+      </article>
+
+      <article id="changes" class="policy-card">
+        <h2><span class="section-num">7</span> Policy Updates</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates or legal
+          requirements. Any changes will be posted on this page with an updated effective date.
+        </p>
+      </article>
+
+      <article id="contact" class="policy-card">
+        <h2><span class="section-num">8</span> Contact</h2>
+        <p>
+          If you have questions about this Privacy Policy or the app, you can reach the developer
+          via the official repository issue tracker:
+          <a href="https://github.com/saqib-cipher/BlockForge/issues" target="_blank" rel="noopener noreferrer">github.com/saqib-cipher/BlockForge/issues</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 BAC Puzzle Game Block Arrow Card (<code>glab.blockforge</code>). All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
